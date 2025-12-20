@@ -1,27 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Chatbot</title>
+  <meta charset="UTF-8">
+  <title>AI Chatbot Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
     body {
       margin: 0;
-      padding: 0;
-      background: #f4f4f7;
       font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+      background: #f4f4f7;
+    }
+
+    .services {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    .services h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .service-box {
+      background: #ffffff;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .whatsapp-btn {
+      display: block;
+      width: fit-content;
+      margin: 20px auto;
+      padding: 12px 20px;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
     }
 
     .chat-container {
-      width: 100%;
       max-width: 420px;
       height: 85vh;
-      background: white;
+      background: #fff;
+      margin: 20px auto;
       border-radius: 14px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.1);
       display: flex;
@@ -31,35 +57,16 @@
 
     .header {
       background: #4b7bec;
-      padding: 16px;
-      color: white;
-      font-size: 20px;
+      color: #fff;
       text-align: center;
+      padding: 16px;
+      font-size: 20px;
     }
 
     .chat-box {
       flex: 1;
       padding: 15px;
       overflow-y: auto;
-    }
-
-    .msg {
-      max-width: 80%;
-      padding: 12px;
-      margin: 8px 0;
-      border-radius: 12px;
-      font-size: 15px;
-      line-height: 1.4;
-    }
-
-    .user {
-      background: #d1e6ff;
-      align-self: flex-end;
-    }
-
-    .bot {
-      background: #f1f1f1;
-      align-self: flex-start;
     }
 
     .input-area {
@@ -83,15 +90,39 @@
       cursor: pointer;
       font-size: 15px;
     }
-
-    button:hover {
-      background: #3867d6;
-    }
   </style>
-
 </head>
+
 <body>
 
+  <!-- SERVICES SECTION -->
+  <div class="services">
+    <h2>Our AI Chatbot Services</h2>
+
+    <div class="service-box">
+      <h3>Website AI Chatbot</h3>
+      <p>24/7 AI chatbot for websites to handle customer queries and collect leads.</p>
+      <strong>Starting from ₹1,999</strong>
+    </div>
+
+    <div class="service-box">
+      <h3>WhatsApp Business Chatbot</h3>
+      <p>Automated WhatsApp replies for enquiries, orders and customer support.</p>
+      <strong>Starting from ₹3,999</strong>
+    </div>
+
+    <div class="service-box">
+      <h3>Instagram / Facebook Auto DM</h3>
+      <p>Auto replies and lead capture from Instagram and Facebook messages.</p>
+      <strong>Starting from ₹2,999</strong>
+    </div>
+
+    <a class="whatsapp-btn" href="https://wa.me/918121571842" target="_blank">
+      Contact on WhatsApp
+    </a>
+  </div>
+
+  <!-- CHATBOT SECTION -->
   <div class="chat-container">
     <div class="header">AI Chatbot</div>
 
@@ -103,6 +134,7 @@
     </div>
   </div>
 
-  <script src="api/chat.js"></script>
+  <script src="chat.js"></script>
+
 </body>
 </html>
